@@ -1,0 +1,6 @@
+{
+  "name": "Routine Tracker",
+  "description": "Daily Routine & Diary Schedule Tracker with a structured timeline, micro-diary, daily progress analytics, and local database persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
